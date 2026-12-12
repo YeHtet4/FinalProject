@@ -14,12 +14,9 @@ import os
 from google import genai
 from google.genai import types
 
-# Your Gemini API key. The best way is to set an environment variable named
-# GEMINI_API_KEY. If you don't, you can paste the key in the quotes below
-# (but remove it before you turn in your code!).
 API_KEY = os.environ.get("GEMINI_API_KEY", "PASTE_YOUR_KEY_HERE")
 
-# The Gemini model we use. Change this if your class uses a different one.
+
 MODEL_NAME = "gemini-3.6-flash"
 
 
